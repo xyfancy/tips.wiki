@@ -7,6 +7,6 @@
 * 先解压文件夹，tar -zxvf  target_file
 * 然后进入解压后的文件夹中，运行以下命令
 
-> cp libflashlayer.so <BrowserPluginsLocation>
+> cp libflashlayer.so  /usr/lib64/mozilla/plugins/
 
 > sudo cp -r usr/* /usr
