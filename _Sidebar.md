@@ -3,3 +3,4 @@
 * [修改Centos7.0截图默认文件夹](https://github.com/xyfancy/tips/wiki/%E4%BF%AE%E6%94%B9Centos7.0%E6%88%AA%E5%9B%BE%E9%BB%98%E8%AE%A4%E6%96%87%E4%BB%B6%E5%A4%B9)
 * [火狐浏览器安装FLASH](https://github.com/xyfancy/tips/wiki/%E7%81%AB%E7%8B%90%E6%B5%8F%E8%A7%88%E5%99%A8%E5%AE%89%E8%A3%85FLASH)
 * [Ubuntu16.04LTS安装sogou输入法](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E5%AE%89%E8%A3%85sogou%E8%BE%93%E5%85%A5%E6%B3%95)
+* [Ubuntu16.04LTS下安装vivado2017.4]()
