@@ -5,3 +5,4 @@
 * [Ubuntu16.04LTS安装sogou输入法](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E5%AE%89%E8%A3%85sogou%E8%BE%93%E5%85%A5%E6%B3%95)
 * [Ubuntu16.04LTS下安装vivado2017.4](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E5%AE%89%E8%A3%85vivado2017.4)
 * [Ubuntu16.04LTS下安装oh-my-zsh](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E5%AE%89%E8%A3%85oh-my-zsh)
+* [Ubuntu16.04LTS下安装Jekyll](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E6%90%AD%E5%BB%BAJekyll)
