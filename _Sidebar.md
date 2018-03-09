@@ -6,3 +6,4 @@
 * [Ubuntu16.04LTS下安装vivado2017.4](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E5%AE%89%E8%A3%85vivado2017.4)
 * [Ubuntu16.04LTS下安装oh-my-zsh](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E5%AE%89%E8%A3%85oh-my-zsh)
 * [Ubuntu16.04LTS下安装Jekyll](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E6%90%AD%E5%BB%BAJekyll)
+* [Ubuntu16.04LTS下使用Minicom](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E4%BD%BF%E7%94%A8Minicom)
