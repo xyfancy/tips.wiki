@@ -12,10 +12,10 @@
 
 **3.配置Minicom**
 
-`minicom -s`进入Serial port setup，修改Serial Device为`/dev/ttyUSB1`，然后Save setup as dfl，最后exit。
+`sudo minicom -s`进入Serial port setup，修改Serial Device为`/dev/ttyUSB1`，然后Save setup as dfl，最后exit。
 
 **4.启动minicom**
 
-`minicom`
+`sudo minicom`
 
 退出先Crtl+A,然后Z，最后Q。如果显示设备被锁住，先输入`ls /var/lock`查看，然后`kill 0`。
