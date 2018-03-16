@@ -26,7 +26,7 @@
 
 **4.将vivado路径输出**
 
-在.zshrc中添加一下语句
+在~/.zshrc中添加一下语句
 
     source /opt/Xilinx/Vivado/2017.4/settings64.sh
 
