@@ -8,3 +8,5 @@
 * [Ubuntu16.04LTS下安装Jekyll](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E6%90%AD%E5%BB%BAJekyll)
 * [Ubuntu16.04LTS下使用Minicom](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E4%BD%BF%E7%94%A8Minicom)
 * [Ubuntu16.04LTS下搭建Python3](https://github.com/xyfancy/tips/wiki/Ubuntu16.04LTS%E4%B8%8B%E6%90%AD%E5%BB%BAPython3%E7%8E%AF%E5%A2%83)
+* [Centos7.0添加Xilinx SDK交叉编译路径](https://github.com/xyfancy/tips/wiki/Centos7.0%E6%B7%BB%E5%8A%A0Xilinx-SDK%E4%B8%8B%E7%9A%84%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91%E8%B7%AF%E5%BE%84)
+
