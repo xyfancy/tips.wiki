@@ -33,7 +33,6 @@
     export PATH=/opt/Xilinx/Vivado/2017.4/bin:$PATH
 
 
-
     
 
 
